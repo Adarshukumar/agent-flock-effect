@@ -18,6 +18,9 @@ export default defineConfig(async ({ mode }) => {
   }
 
   return {
+    // Project pages live at https://<user>.github.io/<repo>/ — assets must
+    // be requested relative to that sub-path, not the domain root.
+    base: '/agent-flock-effect/',
     plugins,
     envPrefix: ['VITE_', 'NEXT_PUBLIC_'],
     define: processEnvDefines,
